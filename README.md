@@ -64,3 +64,18 @@ and exact n=t+3=7 regime (unpublished) and n=8 values Q=2/5,7/15,17/35
 
 Finite n=9,10 only; the m=5 cells and Q_6(10) are intervals, not exact; no asymptotic
 or jump conclusion; at-least convention for alpha in (0,1/2) only.
+
+## Correction / reviewer note (Erdős Problem a Day review, 2026-12-27, submission b8eft9: VERIFIED)
+
+The colourings and exact entries above stand, but two corrections apply.
+First, this is **not new**: the same table appeared in an earlier reader
+submission (https://erdosproblemaday.com/submission/b8jt4u), as the
+reviewer notes (2026-12-27); any novelty wording above is withdrawn and
+this package stands only as a recomputation/confirmation. Second, the
+three cells left open above are settled by the reviewer (2026-12-27):
+Q_5(9) = Q_5(10) = 1/5 and Q_6(10) = 2/5, so our own witnesses for those
+cells were already optimal. These settled values are the reviewer's,
+cited here, not proved by the searches in this repository. With them,
+the step-function consequences extend to F=6 on (1/5,7/15] for n=9, and
+F=6 on (1/5,2/5], F=7 on (2/5,17/35] for n=10 (reviewer values used).
+Still finite/partial, not a complete solution, no prize.
