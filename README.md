@@ -1,4 +1,4 @@
-# Erdős #161, t=4 — exact finite Q values for n=9 (m>=6) and n=10 (m>=8) (partial)
+# Erdős #161, t=4 — exact finite Q values for n=9 (m>=6) and n=10 (m>=7) (partial)
 
 **Status: finite partial result only.** Erdős Problem #161 (prize $500)
 asks about jumps in `F^(t)(n,alpha)`, the least `m` such that the
@@ -21,20 +21,19 @@ alpha=0 endpoint is excluded).
 | n | m=5 | m=6 | m=7 | m=8 | m=9 | m=10 |
 |---|---|---|---|---|---|---|
 | 9 | [1/5, 2/5] | **7/15 exact** | **17/35 exact** | **1/2 exact** | **1/2 exact** | — |
-| 10 | [1/5, 2/5] | [2/5, 7/15] | [16/35, 17/35] | **1/2 exact** | **1/2 exact** | **1/2 exact** |
+| 10 | [1/5, 2/5] | [2/5, 7/15] | **17/35 exact** | **1/2 exact** | **1/2 exact** | **1/2 exact** |
 
 Exact entries attain the parity bound, so the explicit colouring alone
 proves exactness — no solver trust. Interval entries give an explicit
 witness for the lower end; the upper end is the parity bound. Whether
-`Q_5(9)=2/5`, `Q_6(10)=7/15`, `Q_7(10)=17/35` is **open here**: SAT
+`Q_5(9)=2/5` or `Q_6(10)=7/15` is **open here**: SAT
 (sequential-counter and direct encodings, Kissat, 600s limits), ILP
-(HiGHS, 120–240s) and simulated annealing (30 seeds; best penalties 6, 26,
-resp. >0) neither found witnesses nor proved unsatisfiability. No
+(HiGHS, 120–240s) and simulated annealing (30 seeds; best penalties 6 and 26 resp.) neither found witnesses nor proved unsatisfiability. No
 exactness is claimed for those cells.
 
 Consequences for the step function (0<alpha<1/2): for n=9,
 `F=6` on `(2/5,7/15]`, `F=7` on `(7/15,17/35]`, `F=8` on `(17/35,1/2)`;
-for n=10, `F=8` on `(17/35,1/2)`. (For m<5, Q_m=0.)
+for n=10, `F=7` on `(7/15,17/35]`, `F=8` on `(17/35,1/2)`. (For m<5, Q_m=0.)
 
 ## Method
 
@@ -63,5 +62,5 @@ and exact n=t+3=7 regime (unpublished) and n=8 values Q=2/5,7/15,17/35
 
 ## Limitations
 
-Finite n=9,10 only; three cells are intervals, not exact; no asymptotic
+Finite n=9,10 only; the m=5 cells and Q_6(10) are intervals, not exact; no asymptotic
 or jump conclusion; at-least convention for alpha in (0,1/2) only.
